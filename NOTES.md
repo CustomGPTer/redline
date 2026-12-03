@@ -1,8 +1,9 @@
-Redline 1.0.1 ties the app into TorusApps.com.
+Redline 1.0.2.
 
-- New 2.5-second animated opening screen after Android's own start-up screen, and the Android 12+ start-up screen now shows the Redline icon centred on its dark background.
-- The update check now reads the signed app list on torusapps.com instead of GitHub. A newer version shows "Update available" and opens torusapps.com/redline/; nothing downloads inside the app.
-- The in-app Other apps list is gone. More apps now opens torusapps.com.
-- About and updates: Website, More apps, Privacy policy and Email on torusapps.com, and "Developed by Jonathan Jackson".
+- A Wear OS watch app to run and follow your workouts from your wrist.
+- More accurate interval timing, even when the phone is busy, and a workout in progress can be recovered after the app closes.
+- Safer saving and backups, with checks on restored data.
+
+`Redline.apk` is the phone app. `Redline-Watch.apk` is the Wear OS watch app; install it on the watch alongside the phone app.
 
 Installs over the earlier version and keeps everything.
