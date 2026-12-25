@@ -37,6 +37,7 @@ Redline runs Tabata, EMOM, circuits and your own workouts with a full-screen col
 - **History and records:** A calendar of every session, with its graph, an effort score and your notes, plus records and eight-week trends.
 - **Goals, streaks and badges:** A weekly goal, a day streak and a weeks-on-goal streak, planned rest days that keep it, and 22 badges.
 - **Five plans:** Four to eight weeks each, three sessions a week, a little harder as they go.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Download the Redline APK
 
