@@ -1,7 +1,7 @@
-Redline 1.0.4
+Redline 1.0.5
 
 New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Redline follows your phone's language, or pick one in Settings > Language.
+- Fixed: Done on the workout summary now goes to Home. Before, the summary came straight back.
+- The back arrow and Delete on that screen had the same fault and are fixed too.
 
 Nothing else has changed. Install over your current Redline to keep everything.
